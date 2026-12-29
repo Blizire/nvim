@@ -13,8 +13,6 @@ vim.opt.signcolumn = "yes" -- always show the sign column so text doesn't shift
 vim.opt.updatetime = 250 -- ms of idle time before CursorHold fires
 
 vim.opt.background = "dark"
-require("stiles").setup()
-vim.cmd.colorscheme("stiles")
 
 -- setting tab width
 vim.opt.tabstop = 4      -- Number of spaces that a <Tab> in the file counts for
