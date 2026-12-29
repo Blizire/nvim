@@ -20,6 +20,7 @@ local function select_file()
 
   vim.api.nvim_create_autocmd('TermClose', {
     buffer = bufnr,
+    nested = true,
     callback = function()
       if vim.fn.filereadable(selection_file) == 0 then
         return
@@ -32,7 +33,7 @@ local function select_file()
       end
 
       local file_bufnr = vim.fn.bufadd(selection)
-      vim.fn.bufload(file_bufnr)
+      vim.api.nvim_buf_call(file_bufnr, vim.cmd.edit)
       if vim.api.nvim_win_is_valid(winid) then
         vim.api.nvim_win_set_buf(winid, file_bufnr)
       else
