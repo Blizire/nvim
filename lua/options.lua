@@ -5,7 +5,6 @@ vim.opt.colorcolumn = "80,120"
 vim.opt.ignorecase = true -- ignore case in search
 vim.opt.swapfile = false -- disable swap files
 vim.opt.number = true -- show line numbers
-vim.opt.relativenumber = true -- numbers are relative to current pos
 vim.opt.cursorline = true -- highlight current line
 vim.opt.scrolloff = 8 -- pad 8 lines below and above the cursor
 vim.opt.splitright = true -- vertical splits open to the right
